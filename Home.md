@@ -1,6 +1,7 @@
 # Color Management in Rust
 
-The goal of this project is to create a native Rust color management library using spectral color based workflows, based on iccMax color profiles.
+The goal of this project is to create a native Rust color management library using standard ICC profiles.
+The library will support traditional, colorimetry based workflows, but the end goal is to fully support spectral data based iccMAX color profiles. 
 
 # Roadmap
 
